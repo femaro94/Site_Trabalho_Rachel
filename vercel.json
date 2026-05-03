@@ -1,0 +1,8 @@
+{
+    "rewrites": [
+      {
+              "source": "/",
+              "destination": "/Material_Educativo_Leptospirose.html"
+      }
+        ]
+}
